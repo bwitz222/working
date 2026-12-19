@@ -514,7 +514,9 @@ class, which sector medians were sourced and which were DATA UNAVAILABLE, every 
 These rules apply to all output without exception:
 
 1. **Banned vocabulary:** Do not use "buy," "sell," "hold," "overweight," "underweight,"
-   "recommend," or "invest" anywhere in the HTML.
+   "recommend," or "invest" in report copy: explainers, takeaways, risks, catalysts, the verdict
+   and every label. The mandated footer disclaimer is the one exemption. Ship it verbatim; it uses
+   "investment recommendations" only to deny giving them.
 2. **Data discipline:** Every number rendered in the HTML must originate from
    Phase 1. Do not introduce new values in Phase 2.
 3. **Single file, zero network:** No external stylesheets, scripts, fonts, or images. No CDN.

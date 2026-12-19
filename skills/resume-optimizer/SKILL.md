@@ -154,7 +154,7 @@ Use doc-coauthoring methodology. Sections in this order:
 - Brainstorm 5–10 bullet options for experience entries
 - User curates: keep / remove / combine
 - Draft the section
-- Run the GATE v1 de-slop pass inline, deep tier (see Stage 3)
+- Dispatch `gate`, deep tier (see Stage 3)
 - Iterate until section is locked
 
 **Experience bullets — the hard rule:**
@@ -184,7 +184,7 @@ For every experience bullet:
 1. Identify the verb — is it strong? (See `references/banned-phrases.md` → Weak Verb list)
 2. Check for passive construction — rewrite to active
 3. Check for metric — add if user can provide one, flag if not
-4. Check for AI/slop language, applying the de-slop rules from `write` inline
+4. Check for AI/slop language (`gate` runs the full pass below)
 5. Check keyword alignment against JD — weave in naturally if truthful
 
 **Show changes as before → after for the first section** so the user sees the logic. After that, draft full sections unless they ask for before/after.
@@ -256,7 +256,7 @@ Flag that their current resume is structured for their old role. Before rewritin
 Skip the "Years of experience" intake. Restructure the order: Education first, then Projects, then any internships or part-time work, then Skills. Bullets focus on scope and initiative rather than business impact. Don't manufacture metrics that don't exist.
 
 **User asks to "make it sound less AI":**
-Run Stage 3.3 and 3.4 only. Skip full rewrite unless they want it.
+Run Stage 3.3 only. Skip full rewrite unless they want it.
 
 **User is applying to a government / federal role:**
 Flag: federal resumes (USAJOBS) follow completely different conventions — longer, narrative, must include GS-level keywords, requires specific formatting. Do not apply private-sector best practices to federal resumes without flagging this fork first.
@@ -268,7 +268,7 @@ Be more thorough on language clarity. Don't introduce idioms or colloquialisms t
 Don't hide gaps — ATS will surface them anyway and recruiters notice. Instead, help frame what they did during the gap (caregiving, freelance, study, health). If they want to de-emphasize, shift to functional resume format — but flag that some ATS systems score functional resumes lower.
 
 **User wants cover letter too:**
-Use the same JD and revised resume as source material. Keep to 3 paragraphs max: why this role, why this company, one specific proof point. Apply a GATE v1 de-slop pass.
+Use the same JD and revised resume as source material. Keep to 3 paragraphs max: why this role, why this company, one specific proof point. Dispatch `gate`, deep tier.
 
 ---
 

@@ -58,7 +58,7 @@ Once you have the JD, extract or confirm:
 
 Before writing, run web searches on the company. Do a minimum of two searches:
 1. `[company name] investment strategy / fund focus / business model` (or equivalent for their industry)
-2. `[company name] recent news 2024 2025` — fundraises, notable deals, hires, expansions, awards
+2. `[company name] recent news [current year]` — fundraises, notable deals, hires, expansions, awards
 
 You want real intelligence, not boilerplate. Find:
 

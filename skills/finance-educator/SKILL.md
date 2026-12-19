@@ -85,9 +85,9 @@ colours. Every design decision serves clarity.
 - Generous negative space — a slide that looks sparse reads as confident.
 - Asymmetric preferred over centered. One strong element beats three weak ones.
 
-**Memorable moment.** Every deck needs one slide that stops the room: a historical price chart with one inflection circled in gold and nothing else, a single question in large Montserrat Bold, or a stark comparison table. Design this slide first — it sets the visual register for the rest of the deck.
+**Memorable moment.** Every deck needs one slide that stops the room: a historical price chart with one inflection circled in gold and nothing else, a single question in large Calibri Bold, or a stark comparison table. Design this slide first — it sets the visual register for the rest of the deck.
 
-**What to avoid:** gradients, shadows, decorative borders, clip art, stock illustrations, colored backgrounds other than black or white, any font not listed above.
+**What to avoid:** gradients, shadows, decorative borders, clip art, stock illustrations, colored backgrounds other than black or white, any font outside the brand file.
 
 ### Slide-Level Rules
 

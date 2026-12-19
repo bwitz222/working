@@ -63,7 +63,7 @@ extension to that contract, not a replacement for it.
 - Binary negations: "Not because X. Because Y." → "Because Y."
 - Dramatic fragmentation: "Risk. That's the word that defines this semester." → one direct sentence.
 - Rule of three for its own sake: if three items don't each add value, cut to two or one.
-- Em dash overuse: maximum one em dash per paragraph. Use commas or periods instead.
+- Em dashes: none. Use commas, periods or parentheses.
 
 ### Deep tier
 

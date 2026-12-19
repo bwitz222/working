@@ -18,45 +18,18 @@ If a chart exists for the claim, use it. Never describe a chart in words.
 
 ## Aesthetic Execution — Purdue Palette
 
-### Typography
+### Typography and Color
 
-Two fonts. Fixed.
-
-**Titles:** Montserrat Bold (Purdue's brand typeface). Fallback: IBM Plex Sans Bold.
-**Body / labels:** Source Sans Pro Regular. Fallback: DM Sans.
+Fonts, hex values and WCAG-verified contrast pairs come from `purdue-smif-brand-guidelines`, which is
+the single authority. Do not define a second font stack or palette here. Load that file for the
+Calibri hierarchy and the contrast table.
 
 - Titles: 36–44pt, left-aligned, never centered
 - Body: 20–24pt minimum on projected slides
 - Captions / axis labels: 16–18pt (18pt floor for projection)
-- Never use Inter, Arial, Calibri, Roboto, or Helvetica
-
-### Color — Verified Contrast Ratios
-
-All pairs below are WCAG 2.1 AA verified.
-
-**On dark slides (black `#000000` background):**
-
-| Element | Color | Hex | Ratio |
-|---|---|---|---|
-| Titles, key callouts | Purdue Old Gold | `#CFB991` | 11.0:1 ✅ |
-| Body text, bullets | White | `#FFFFFF` | 21.0:1 ✅ |
-| Subheadings (24pt+) | Aged Gold | `#8E6F3E` | 4.5:1 ✅ large only |
-| Chart highlight / primary series | Purdue Old Gold | `#CFB991` | 11.0:1 ✅ |
-| Secondary data series | White | `#FFFFFF` | 21.0:1 ✅ |
-
-**On light slides (white `#FFFFFF` background — handouts only):**
-
-| Element | Color | Hex | Ratio |
-|---|---|---|---|
-| Titles, body text | Black | `#000000` | 21.0:1 ✅ |
-| Subheadings, primary series | Aged Gold | `#8E6F3E` | 4.7:1 ✅ |
-| Captions, axis labels | Railway Gray | `#555960` | 7.0:1 ✅ |
-| Chart secondary series | Black | `#000000` | 21.0:1 ✅ |
-
-**Hard rules from contrast testing:**
-- Purdue Gold (`#CFB991`) on white = 1.9:1 — **never use as text on white backgrounds**
-- Railway Gray (`#555960`) on black = 3.0:1 — **never use as text on dark backgrounds**
-- Aged Gold on black is borderline — **large text (24pt+) only**, never body text
+- Dark slides: black background, gold for titles and the primary chart series, white for body text
+- Light slides (handouts only): black text on white. Never use gold as text on white
+- Gray never goes on a dark background as text. Check every pair against the brand file's contrast table
 
 ### Layout
 
@@ -64,7 +37,7 @@ Left-anchor all text. Charts sit right or fill the lower half. No centered layou
 
 Generous negative space. A sparse slide reads as confident. A cramped slide reads as unprepared.
 
-**The memorable moment.** Every deck needs one slide that stops the room: a price series with one inflection circled in Purdue Gold and nothing else, a single question in large Montserrat Bold, or a stark comparison. Design this slide first — it sets the visual register for the rest of the deck.
+**The memorable moment.** Every deck needs one slide that stops the room: a price series with one inflection circled in Purdue Gold and nothing else, a single question in large Calibri Bold, or a stark comparison. Design this slide first — it sets the visual register for the rest of the deck.
 
 ---
 

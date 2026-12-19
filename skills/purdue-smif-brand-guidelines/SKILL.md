@@ -225,7 +225,7 @@ Solid Black background. `logo-on-dark` centered or bottom-right at 2.0–2.5 in 
 
 ### Word / Memos
 
-Start from `SMIF-Memo-Template.docx`. From scratch: `logo-primary` top-left letterhead; headings Calibri Bold Black; subheadings Calibri Bold Purdue Gold; body Calibri Regular Purdue Gray 11pt; page numbers Purdue Gray bottom-right; Purdue Gold horizontal rule below the letterhead logo.
+Build from scratch: `logo-primary` top-left letterhead; headings Calibri Bold Black; subheadings Calibri Bold Purdue Gold; body Calibri Regular Purdue Gray 11pt; page numbers Purdue Gray bottom-right; Purdue Gold horizontal rule below the letterhead logo.
 
 ### PDFs / Reports
 

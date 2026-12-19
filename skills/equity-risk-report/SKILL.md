@@ -269,9 +269,8 @@ After closing `</scratchpad>`, output raw HTML only.
 </html>
 ```
 
-**No external requests of any kind.** The Tailwind Play CDN and jsDelivr were previously specified
-here; both are blocked by the artifact CSP and by restricted networks, and the Play CDN is not
-production-grade in any case. Write the CSS inline — the class names used throughout this spec are
+**No external requests of any kind.** Tailwind Play CDN and jsDelivr are blocked by the artifact CSP
+and by restricted networks. Write the CSS inline — the class names used throughout this spec are
 a naming convention for that stylesheet, not a Tailwind dependency. The report must render fully
 with the network off.
 
@@ -327,19 +326,13 @@ Each card:
 ```
 
 **Price Chart:**
-```html
-<div class="bg-gray-900 rounded-2xl p-6 border border-gray-800">
-  <h2 class="text-lg font-semibold text-gray-100 mb-4">12-Month Price Trend</h2>
-  <canvas id="priceChart" style="width:100%;height:320px;"></canvas>
-</div>
-```
 
 **Never synthesise the price series.** An interpolated or noise-generated line is a fabricated
 figure wearing a chart's clothes, and it is barred by this skill's own no-fabrication rule, by
 `equity-research-foundation` Phase 0, and by `smif-initiation-pipeline` Compliance 3. It also has
 no valid `decision-provenance` tag, because there is no source to name.
 
-Add a Step 1b to Phase 1: pull 12 real monthly closes (SEC EDGAR, Yahoo Finance, or Macrotrends —
+Phase 1, Step 1b: pull 12 real monthly closes (SEC EDGAR, Yahoo Finance, or Macrotrends —
 same priority order as Step 1) and record each with its date and source. Then draw them as an
 inline `<svg>` polyline sized to the data — no charting library, no CDN, no build step:
 

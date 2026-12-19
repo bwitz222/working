@@ -34,7 +34,7 @@ log's Distribution blockers section with a reason. No silent skips.
 - [ ] CY notation only; no FY anywhere. Quarters: "Q1 2026" body, "Q126" tables.
 - [ ] $X Million / $X Billion spelled out; multiples 18.2×; zero before decimals;
       tickers ALL CAPS.
-- [ ] Em dashes ≤1 per paragraph across all prose; no banned phrases (robust portfolio,
+- [ ] No em dashes in prose; no banned phrases (robust portfolio,
       headwinds/tailwinds, navigate, unlock value, positioned for growth, testament,
       underscore, delve...); no exclamation marks.
 - [ ] Exhibits numbered sequentially with source lines; model exhibits carry the

@@ -80,8 +80,8 @@ catalysts, kill criteria, educational disclaimer. Done.
    and anchor to the name's own forward curve + PT dispersion — never fabricate a comp
    table.
 4. Editorial hard rules: CY never FY · "Q1 2026" body / "Q126" tables · $X Million /
-   $X Billion spelled out · multiples as 18.2× · zero-before-decimal · em dashes ≤1 per
-   paragraph (prefer zero) · no banned finance phrases · numbered Exhibits with source
+   $X Billion spelled out · multiples as 18.2× · zero-before-decimal · no em
+   dashes · no banned finance phrases · numbered Exhibits with source
    lines · active voice · hedged forward-looking statements.
 5. Build mechanics: docx-js via LOCAL npm install (`npm install -g` fails on sandbox
    permissions; `cd /tmp/x && npm init -y && npm install docx` works). US Letter,

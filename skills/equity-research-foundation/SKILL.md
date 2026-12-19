@@ -22,7 +22,7 @@ decision rules**, not summaries. The goal is a defensible edge: every claim abou
 trace to a mechanism that academic or practitioner research has validated.
 
 **Output discipline:** Lead with the conclusion. Name the specific paper/mechanism behind each
-analytical move. Keep briefs to 1 page. If a finding does not change the stock call, cut it.
+analytical move. Keep briefs tight. If a finding does not change the stock call, cut it.
 
 ---
 
@@ -240,7 +240,7 @@ Full mechanism detail: `references/valuation-foundations.md`
 
 **Activate when:** initiating coverage or building a thesis from scratch.
 
-Run all six analytical lenses in sequence and compress into a 1-page brief:
+Run all six analytical lenses in sequence and compress into a short brief:
 
 1. **Active-research justification (Grossman-Stiglitz):** one sentence on the specific inefficiency.
 2. **Factor exposure (Path 4):** where the stock sits on value/size/momentum/quality.
@@ -354,7 +354,7 @@ Verify every box before the analysis leaves your hands. If any fails, fix it or 
 - [ ] Derivative-view check run: no conclusion rests solely on a consensus-aggregating source.
 - [ ] Every conclusion-driving figure carries its attribution tag per `decision-provenance`.
 - [ ] No directive language (buy/sell/hold/target); not-advice note included.
-- [ ] Output leads with the conclusion and fits one page.
+- [ ] Output leads with the conclusion and stays short.
 
 ---
 

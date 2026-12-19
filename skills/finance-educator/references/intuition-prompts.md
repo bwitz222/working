@@ -34,7 +34,7 @@ Never skip the debrief to stay on schedule. The debrief is where the learning ha
 ## Fixed Income
 
 **The 2022 Bond Massacre**
-"In 2022, a pension fund held 30-year US Treasuries — the safest assets in the world. By year end, that portfolio was down 35%. Walk me through how that happened."
+"In 2022, a pension fund held 30-year US Treasuries — the safest assets in the world. By year end, that portfolio was down 35%. Walk me through how that happened." (Verify the figure and date it before use.)
 *Targets: duration risk, price-yield relationship, mark-to-market vs. hold-to-maturity*
 
 **The Yield Curve Signal**
@@ -54,7 +54,7 @@ Never skip the debrief to stay on schedule. The debrief is where the learning ha
 ## Portfolio Construction
 
 **The 60/40 Autopsy**
-"In 2022, a classic 60/40 portfolio fell roughly 17%. The whole point of the bond allocation was to protect against equity drawdowns. What went wrong? Does 60/40 still make sense?"
+"In 2022, a classic 60/40 portfolio fell roughly 17% (verify and date before use). The whole point of the bond allocation was to protect against equity drawdowns. What went wrong? Does 60/40 still make sense?"
 *Targets: correlation breakdown in inflationary regimes, when bonds hedge equities and when they don't*
 
 **The Concentrated Bet**

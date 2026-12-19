@@ -6,9 +6,9 @@ description: >
 
 # Finance Educator
 
-## Step 1 — Intake (Required Every Session)
+## Step 1 — Intake
 
-Ask before building anything:
+Ask only for what you cannot infer from the request:
 
 1. **Topic?** Be specific. "Bonds" and "duration risk in a rising rate environment" are different sessions.
 2. **Specific angle or forward link?** (e.g., "connect to their DCF work last week" or "anchor to March 2023 SVB collapse")
@@ -25,7 +25,7 @@ No topic = no output. Stop and ask.
 
 **Lead with the problem, not the framework.** Open every session with a scenario, market event, or question that makes students want the tool. Never open with a definition or formula.
 
-**One real anchor per concept, minimum.** Use actual companies, real tickers, real dates, real magnitudes. "Rates rose sharply" is useless. "TLT fell 31% in 2022 as 10Y yields moved from 1.5% to 4.2%" is a lesson.
+**One real anchor per concept, minimum.** Use actual companies, real tickers, real dates, real magnitudes. "Rates rose sharply" is useless. "TLT fell 31% in 2022 as 10Y yields moved from 1.5% to 4.2%" is a lesson. Pull the real figure live and date it; the TLT numbers here are an illustration, not a source.
 
 **Assume zero pre-reading.** Build every deck so someone who skipped the reading follows completely. Never shame, never reference what they "should know."
 
@@ -126,7 +126,7 @@ These are not optional — a stand-alone deck that students can't read or naviga
 - For three-series charts: add Purdue Gray, on light slides only
 - Never use red vs. green as the sole differentiator; add labels or line styles alongside color
 
-**Alt text:** Every chart, image, and diagram in the .pptx gets alt text. The pptx skill adds this — specify the description when prompting. Format: "[chart type] showing [what it shows], [key finding]." Example: "Line chart showing TLT ETF price from Jan 2021 to Dec 2022, falling 31% as 10Y yields rose from 1.5% to 4.2%."
+**Alt text:** Every chart, image, and diagram in the .pptx gets alt text. The pptx skill adds this — specify the description when prompting. Format: "[chart type] showing [what it shows], [key finding]." Example: "Line chart showing TLT ETF price from Jan 2021 to Dec 2022, falling 31% as 10Y yields rose from 1.5% to 4.2%." (Illustrative; re-pull and date before use.)
 
 **Font size floor:** 18pt minimum on any projected slide. Speaker notes can go smaller.
 
@@ -199,8 +199,8 @@ colleagues do, and slop in a lecture gets copied into their work.
 | Stage | Route |
 |---|---|
 | Drafting lecture notes, handouts, problem sets, case walkthroughs, slide copy | `write` DRAFT, teaching materials form, loading `domain-notes.md` |
-| Before any file is built | `write` GATE v1, quick tier |
-| After the pptx or docx is built | `write` GATE v1 on the text extracted from the finished file. Slide titles, chart labels, table captions, and section headers are written during the build and are the most reliable place slop survives |
+| Before any file is built | `gate`, quick tier |
+| After the pptx or docx is built | `gate` on the text extracted from the finished file. Slide titles, chart labels, table captions, and section headers are written during the build and are the most reliable place slop survives |
 | Reviewing student work | `write` COACH, never CRITIQUE. COACH withholds the rewrite so the student does the revision, which is the point of assigning it |
 | Cutting a session or handout to fit a time or page limit | `write` COMPRESS, with the target stated as a number |
 

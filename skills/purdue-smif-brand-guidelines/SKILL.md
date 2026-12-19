@@ -256,10 +256,9 @@ Match the request to a pattern. Do not reinvent unless none fits.
 
 Run in order. Stop when the text is clean; do not over-edit.
 
-1. **De-slop pass** · remove AI writing patterns with `write`, CLEAN mode. Key targets for SMIF: significance inflation, finance AI tells (listed under Voice above), meta-commentary, dramatic fragmentation, em dash overuse, and vague attributives.
-2. **Deep tier** · run the GATE v1 deep tier, the 24-pattern catalog, from `write`. Confirm the text reacts to data rather than just reporting it. Vary sentence length.
-3. **Register check** — financial data, legal disclosures, compliance language, and verbatim quoted material are exempt from both passes. Preserve their substance exactly.
-4. **Fabrication check** — confirm no figures, tickers, benchmark names, or company names were invented. Every specific claim must trace to a source or be flagged.
+1. **De-slop pass** · dispatch `gate` at deep tier. SMIF-specific targets (significance inflation, finance AI tells, meta-commentary, dramatic fragmentation, vague attributives) are in `purdue-smif-editorial-style`. Confirm the text reacts to data rather than just reporting it. Vary sentence length.
+2. **Register check** — financial data, legal disclosures, compliance language, and verbatim quoted material are exempt from the pass. Preserve their substance exactly.
+3. **Fabrication check** — confirm no figures, tickers, benchmark names, or company names were invented. Every specific claim must trace to a source or be flagged.
 
 ---
 
@@ -276,7 +275,7 @@ exhibit and chart titles, axis labels, footnotes, slide titles, and summary boxe
 during the build and are the single most reliable place slop and style violations survive.
 
 After the `.docx`, `.pptx`, `.xlsx`, or `.html` is built, extract its text and run this skill's
-rules plus `write` GATE v1 against the extracted text. Only then is the deliverable compliant.
+rules plus `gate` against the extracted text. Only then is the deliverable compliant.
 If text extraction cannot be run, say so and list the build-time elements as unchecked.
 
 Body prose already cleared and untouched since is not re-checked. Check what changed and what

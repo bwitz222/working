@@ -35,7 +35,7 @@ Execute in two strict sequential phases. Do not begin Phase 2 until Phase 1 is c
 
 ## Phase 1: Data Collection and Scoring
 
-Open a `<scratchpad>` block. Complete every step inside it before writing any HTML.
+Complete every step below before writing any HTML. Do the work in your reasoning, not in the response. Record each sourced figure with its source and as-of date. When a code tool is available, compute the scores with it.
 
 ### Step 0: Input Validation
 
@@ -91,20 +91,7 @@ Record:
 - Sector median EV/EBITDA
 - Source URL
 
-**Fallback defaults** (use only if search returns nothing; label them as defaults):
-
-| Sector | Median P/E | Median EV/EBITDA |
-|---|---|---|
-| Technology | 28x | 20x |
-| Healthcare | 22x | 14x |
-| Consumer Discretionary | 19x | 12x |
-| Consumer Staples | 21x | 13x |
-| Financials | 12x | 9x |
-| Energy | 14x | 8x |
-| Industrials | 18x | 11x |
-| Utilities | 17x | 10x |
-| Real Estate | 30x | 18x |
-| Materials | 16x | 10x |
+If search returns no sector median, write "DATA UNAVAILABLE". Do not substitute an estimate or a remembered default. The sub-criterion scores 50 and notes it.
 
 ---
 
@@ -233,19 +220,19 @@ Assign risk label and color:
 | 40–69 | MODERATE RISK | `#F59E0B` |
 | 70–100 | LOWER RISK | `#22C55E` |
 
-Close `</scratchpad>` only after all six steps are fully completed.
+Phase 1 is complete only when all six steps are done.
 
 ---
 
 ## Phase 2: HTML Output
 
-After closing `</scratchpad>`, output raw HTML only.
+After Phase 1, output raw HTML only.
 
 **Hard rules for output format:**
 - No markdown code fences around the HTML
 - No introductory text before `<!DOCTYPE html>`
 - No trailing text, explanation, or commentary after `</html>`
-- Every number in the HTML must originate from the scratchpad — no new values introduced in Phase 2
+- Every number in the HTML must originate from Phase 1, with no new values introduced in Phase 2
 
 ---
 
@@ -379,7 +366,7 @@ Each pillar card structure:
     <div class="h-2 rounded-full transition-all"
          style="width:{{SUB_SCORE}}%; background:{{SCORE_COLOR}}"></div>
   </div>
-  <!-- Explainer paragraph (2–4 sentences from scratchpad data) -->
+  <!-- Explainer paragraph (2–4 sentences from Phase 1 data) -->
   <p class="text-sm text-gray-300 leading-relaxed">{{EXPLAINER}}</p>
   <!-- Beginner Take -->
   <aside class="border-l-4 rounded-r-lg p-3"
@@ -479,7 +466,7 @@ Metric cards per pillar:
 ```
 
 Each risk and catalyst must be specific and grounded in actual news or filing data from
-the scratchpad. Generic statements like "competition may increase" or "markets could decline"
+Phase 1. Generic statements like "competition may increase" or "markets could decline"
 are not acceptable.
 
 ---
@@ -520,24 +507,23 @@ are not acceptable.
 
 **Provenance (mandatory).** Every dashboard carries a provenance section at page end, always present in
 the DOM and never lazy-loaded, per `decision-provenance`. It records: source and as-of date per figure
-class, which sector medians are live versus fallback defaults, every single-sourced figure, and any
-`[MODEL]` input whose movement would change a score band. A score computed from fallback defaults and a
-score computed from live sector medians must not look identical to the reader.
+class, which sector medians were sourced and which were DATA UNAVAILABLE, every single-sourced figure, and any
+`[MODEL]` input whose movement would change a score band. A score with unavailable sector medians must not look identical to one built on sourced medians.
 
 
 These rules apply to all output without exception:
 
 1. **Banned vocabulary:** Do not use "buy," "sell," "hold," "overweight," "underweight,"
    "recommend," or "invest" anywhere in the HTML.
-2. **Data discipline:** Every number rendered in the HTML must originate from the
-   scratchpad. Do not introduce new values in Phase 2.
+2. **Data discipline:** Every number rendered in the HTML must originate from
+   Phase 1. Do not introduce new values in Phase 2.
 3. **Single file, zero network:** No external stylesheets, scripts, fonts, or images. No CDN.
    Everything inline. The report must render fully offline.
 4. **No fabricated figures, anywhere, including charts:** every plotted point is a sourced,
    dated observation. If it cannot be sourced, the chart is omitted, not synthesised.
-5. **Clean output:** After `</scratchpad>`, output raw HTML only. No code fences,
+5. **Clean output:** After Phase 1, output raw HTML only. No code fences,
    no preamble, no trailing commentary.
-6. **Phase gate:** Do not begin writing HTML until all six scratchpad steps are complete
+6. **Phase gate:** Do not begin writing HTML until all six Phase 1 steps are complete
    and the final score arithmetic has been verified.
 
 ---
@@ -547,9 +533,9 @@ These rules apply to all output without exception:
 The narrative sections of the report (thesis, risk commentary, catalyst notes, the summary
 block) route through the `write` skill before the HTML ships.
 
-1. Draft the prose, then run `write` GATE v1 at deep tier. Deep tier is mandatory here: the
+1. Draft the prose, then dispatch `gate` at deep tier. Deep tier is mandatory here: the
    report is a full document and it is client- or committee-facing.
-2. Load `domain-finance.md` with the gate. Every price, yield, multiple, and economic figure
+2. Load `write`'s `domain-finance.md` with the gate. Every price, yield, multiple, and economic figure
    carries an as-of date and a named source, and the compliance rules on recommendation
    language are blocking.
 3. If the report reaches a private client or prospect rather than an internal committee, load

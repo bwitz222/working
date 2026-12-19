@@ -8,8 +8,8 @@ For each topic, use the listed anchor as the session hook. Real data only — th
 |---|---|
 | Equities: valuation multiples | Tesla P/E vs. Ford P/E (2021–2022 re-rating); meme stocks; any sector de-rating |
 | Equities: earnings and price | Pick any recent earnings miss or beat. Walk through what happened to the stock and why the market reacted as it did |
-| Efficient markets / factors | SPIVA data: % of active managers underperforming the S&P 500 over 15 years (typically 90%+) |
-| Bond pricing / duration | TLT ETF: -31% in 2022 as 10Y yields moved 1.5% → 4.2% |
+| Efficient markets / factors | SPIVA data: % of active managers underperforming the S&P 500 over 15 years (typically 90%+) (illustrative; pull live and date before use) |
+| Bond pricing / duration | TLT ETF: -31% in 2022 as 10Y yields moved 1.5% → 4.2% (illustrative; pull live and date before use) |
 | Yield curve | 2019 inversion followed by recession; 2023 uninversion; use FRED data |
 | Credit spreads | HY spread widening March 2020 (crisis); tightening post-QE. ICE BofA index via FRED |
 | Diversification | 60/40 in 2022: equities and bonds fell simultaneously — correlation spiked to 1 |
@@ -17,7 +17,7 @@ For each topic, use the listed anchor as the session hook. Real data only — th
 | Rebalancing | Show what a 60/40 portfolio looks like after 10 years without rebalancing — it becomes 80/20+ |
 | Options basics | Earnings play where stock moves 10% but the option buyer loses money due to IV crush |
 | Hedging vs. speculation | Southwest Airlines fuel hedges saved them in 2008; contrast with speculative oil positions |
-| Futures | April 2020: WTI crude futures went negative (-$37/barrel). Memorable, vivid, real |
+| Futures | April 2020: WTI crude futures went negative (-$37/barrel). Memorable, vivid, real (illustrative; pull live and date before use) |
 | Inflation and asset classes | TIPS vs. nominal bonds; real estate in 1970s stagflation; gold performance |
 | Central bank policy | Map Fed rate decisions to SPX reactions 2022–2023. Show "don't fight the Fed" empirically |
 | International diversification | EM vs. S&P 500 over 20 years; currency risk via 2015 China devaluation |

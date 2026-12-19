@@ -34,7 +34,7 @@ Ask the user to choose a mode. If they already provided enough context, infer th
 User has a resume. May or may not have a job description.
 
 ### Mode B: Build From Scratch
-User has experience but no resume. Use doc-coauthoring workflow (Stage 2 below).
+User has experience but no resume. Follow Stage 2 below.
 
 ### Mode C: ATS Audit Only
 User wants a fast pass/fail score against a specific job posting. Skip full rewrite.
@@ -140,7 +140,7 @@ Report the score, then **ask the user how they want to proceed** before rewritin
 
 ## STAGE 2B: BUILD FROM SCRATCH (Mode B)
 
-Use doc-coauthoring methodology. Sections in this order:
+Build section by section, in this order:
 
 1. Contact block + headline
 2. Summary / Profile (optional — only if it adds something the bullets don't)

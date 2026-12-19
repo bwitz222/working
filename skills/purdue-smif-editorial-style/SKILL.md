@@ -33,11 +33,11 @@ description: Apply Purdue Student Managed Investment Fund (SMIF) editorial style
 
 ## Writing quality: de-slop gate integration
 
-Run both passes before finalizing any body-copy deliverable. Neither pass applies to financial data tables, legal disclosures, or verbatim quoted material.
+Dispatch `gate` once, at deep tier (it includes the quick tier), before finalizing any body-copy deliverable. The two sections below hold the SMIF-specific extensions to each tier. Neither pass applies to financial data tables, legal disclosures, or verbatim quoted material.
 
 ### Quick tier
 
-Dispatch `gate` (quick tier). It owns the contract — rules, checklist, and tiers — and its
+`gate` owns the contract — rules, checklist, and tiers — and its
 `references/deslop-rules.md` is the only authority on what a pass contains. Do not restate the
 count here; a number written into this file is how it goes stale. What follows is the SMIF-specific
 extension to that contract, not a replacement for it.
@@ -67,7 +67,7 @@ extension to that contract, not a replacement for it.
 
 ### Deep tier
 
-Dispatch `gate` (deep tier). Key patterns as they show up in financial writing:
+Key patterns as they show up in financial writing:
 
 | Pattern | SMIF manifestation | Fix |
 |---|---|---|
@@ -379,7 +379,7 @@ exhibit and chart titles, axis labels, footnotes, slide titles, and summary boxe
 during the build and are the single most reliable place slop and style violations survive.
 
 After the `.docx`, `.pptx`, `.xlsx`, or `.html` is built, extract its text and run this skill's
-rules plus `write` GATE v1 against the extracted text. Only then is the deliverable compliant.
+rules plus `gate` against the extracted text. Only then is the deliverable compliant.
 If text extraction cannot be run, say so and list the build-time elements as unchecked.
 
 Body prose already cleared and untouched since is not re-checked. Check what changed and what

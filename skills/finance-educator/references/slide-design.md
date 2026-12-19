@@ -54,7 +54,7 @@ Generous negative space. A sparse slide reads as confident. A cramped slide read
 ### Real-World Anchor
 - Follows concept introduction. Always
 - Must include: real company/ticker, real date, real magnitude
-- Example: "Duration in practice — TLT fell 31% in 2022 as 10Y yields rose from 1.5% to 4.2%"
+- Example: "Duration in practice — TLT fell 31% in 2022 as 10Y yields rose from 1.5% to 4.2%" (example only; pull live and date before use)
 
 ### Intuition Challenge
 - Scenario + question only. No answer on this slide

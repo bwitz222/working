@@ -44,8 +44,7 @@ rest of this stage.
    `scripts/recalc.py` to zero errors → key cells vs shadow model → live toggle test
    (Bear → recalc → IV matches hidden compute → restore Base → recalc) → WACC-builder
    cross-check = 0 → READ the full sensitivity grids and record actual min/max. Grid
-   numbers quoted anywhere downstream come from this read, never from memory (a live run
-   caught a misquoted range exactly here).
+   numbers quoted anywhere downstream come from this read, never from memory.
 6. Surface every guardrail hit (G-13/15/19/20/22/29/30/31/33...) in-model with yellow
    note cells and in the run log. G-20 divergence between GGM-implied and comp exit
    multiples is usually the thesis tension — feature it, don't fix it.
@@ -54,7 +53,7 @@ rest of this stage.
 
 Invoke `equity-risk-report`. Reuse Stage 0 data; add the quarterly
 financials page if not yet pulled. Score strictly per rubric with arithmetic shown.
-Label fallback sector medians as defaults. Risks/catalysts must each be specific and
+Mark unavailable sector medians DATA UNAVAILABLE; use no fallback figures. Risks/catalysts must each be specific and
 dated — no generic entries. Keep implied-growth/WACC statements consistent with Stage 2
 back-solves to the same decimal.
 
@@ -94,7 +93,7 @@ catalysts, kill criteria, educational disclaimer. Done.
 
 ## Stage 5: QC, Challenge, Delivery
 
-1. `write` GATE v1 deep tier on all prose deliverables. Recurring catches:
+1. `gate` deep tier on all prose deliverables. Recurring catches:
    binary contrasts, paired em dashes, meta-commentary openers, inanimate actors, FY
    notation. Patch the build script and rebuild; re-validate after every rebuild.
 2. Consistency sweep: identical price, as-of dates, IVs, and implied-growth figures (to

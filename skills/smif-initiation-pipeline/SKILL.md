@@ -54,7 +54,7 @@ verified programmatically. File naming: `YYYY-MM-DD_TICKER_type.ext`.
 ## Pipeline Map
 
 Skills are bare names (see Skill references above). Two editorial passes bracket the
-prose: `write` GATE v1 runs DURING drafting (Stages 1, 4) so prose lands clean, and again
+prose: `gate` runs DURING drafting (Stages 1, 4) so prose lands clean, and again
 as the final mechanical pass in Stage 5; `write` CRITIQUE mode interrogates the written
 deliverables ONCE at the end (Stage 5). These are distinct from challenge mode, which
 attacks the thesis, not the writing.
@@ -62,19 +62,19 @@ attacks the thesis, not the writing.
 | Stage | Skill(s) | Output | Depth |
 |---|---|---|---|
 | 0. Data acquisition | `decision-provenance` (`references/vendor-map.md`), then `references/data-sources.md` | in-context dataset, every figure tagged at capture | all |
-| 1. Foundation brief | `equity-research-foundation` (Path 6), then `write` GATE v1 on the drafted brief | `_foundation-brief.md` + run log | all |
+| 1. Foundation brief | `equity-research-foundation` (Path 6), then `gate` on the drafted brief | `_foundation-brief.md` + run log | all |
 | 2. Valuation | `dcf` (YOUR skill; invoke by the exact name `dcf`, never `daloopa:dcf`) + `xlsx` | `_dcf-model.xlsx` (quick: shadow model only) | all |
 | 3. Risk dashboard | `equity-risk-report` | `_risk-report.html` | full only |
-| 4. Report | `purdue-smif-brand-guidelines` + `purdue-smif-editorial-style` + `docx`, then `write` GATE v1 on the drafted prose | `_initiation-report.docx` (quick: `_quick-take.md`) | all |
+| 4. Report | `purdue-smif-brand-guidelines` + `purdue-smif-editorial-style` + `docx`, then `gate` on the drafted prose | `_initiation-report.docx` (quick: `_quick-take.md`) | all |
 | 4b. Provenance | `decision-provenance` | provenance block appended to every deliverable | all |
-| 5. QC + delivery | `write` CRITIQUE (written deliverables) → `write` GATE v1 on the EXTRACTED text of every built file → challenge mode (if on) → `references/qa-checklist.md` | corrected files + finished run log | all |
+| 5. QC + delivery | `write` CRITIQUE (written deliverables) → `gate` on the EXTRACTED text of every built file → challenge mode (if on) → `references/qa-checklist.md` | corrected files + finished run log | all |
 
 Stage detail, calibration rules, and known build traps: `references/stages.md`.
 
 **The artifact rule, Stage 5.** Prose gated before the docx build is not a gated document. Table
 captions, exhibit titles, chart labels, section headers, footnotes, and the executive-summary box
 are written during the build and never see the gate unless someone goes back for them. Extract
-the text from the finished `.docx` and `.html` and run GATE v1 on that. If extraction cannot be
+the text from the finished `.docx` and `.html` and dispatch `gate` on that. If extraction cannot be
 run, say so in the run log and list the build-time elements as ungated.
 
 **The gate ledger.** Body prose cleared at deep tier in Stage 1 or 4 and untouched since is NOT
@@ -102,7 +102,7 @@ rewrite so the analyst does the revision, which is the point of assigning it.
 4. Rigorous-looking output on unverified numbers is the worst failure mode this pipeline
    can produce. When a check cannot be run, say so in the run log rather than skipping
    silently.
-5. Editorial passes (`write` GATE v1 and CRITIQUE) touch prose craft ONLY. They may never
+5. Editorial passes (`gate` and `write` CRITIQUE) touch prose craft ONLY. They may never
    alter a figure, date, source line, exhibit number, disclaimer (all three verbatim-
    locked), Rating/Recommendation wording, or balanced-risk language, and may not inject
    directive language into the brief/HTML/memo. Any rewrite re-enters the full QA checklist
@@ -114,6 +114,6 @@ rewrite so the analyst does the revision, which is the point of assigning it.
    (any input whose reasonable movement changes the Rating, the PT by more than 5%, or a risk
    classification) require recorded human ratification. Unratified material items are distribution
    blockers, listed by name in the run log, never summarized as "some assumptions pending."
-7. Path 6 of `equity-research-foundation` now includes the consensus divergence gate (step 8). Its
+7. Path 6 of `equity-research-foundation` includes the consensus divergence gate (step 8). Its
    output carries into the brief and the report. "No edge here" is a valid and common finding; a
    pipeline that never produces it is not running the gate.
